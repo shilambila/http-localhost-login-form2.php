@@ -1,0 +1,7 @@
+- pipeline: expertpos
+  name: Pipeline
+  refs:
+  - :default
+  events:
+  - type: WEBHOOK
+  fail_on_prepare_env_warning: true
